@@ -35,5 +35,5 @@ I am a results-driven Backend Developer with a strong foundation in building sca
 
 ### 📫 Let's Connect!
 
-- 💼 [LinkedIn](www.linkedin.com/in/hamza-saddouki/)
-- 🐦 [Twitter/X](https://twitter.com/your-handle)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hamza-saddouki/)
+- 🐦 [Twitter/X](https://x.com/hamza_saddouki)
